@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I Miss You Pragati 💘</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+body {
+  background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+  overflow-x: hidden;
+  color: #333;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.glass-box {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  padding: 50px 30px;
+  border-radius: 25px;
+  box-shadow: 0 0 25px rgba(255,255,255,0.3);
+  max-width: 450px;
+  width: 90%;
+  z-index: 2;
+}
+.hero h1 {
+  font-size: 2.5em;
+  color: #e91e63;
+  margin-bottom: 15px;
+}
+.typing {
+  font-size: 1.2em;
+  color: #fff;
+  border-right: 3px solid #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 0;
+  animation: typing 3.5s steps(40, end) forwards, blink 0.75s step-end infinite;
+}
+@keyframes typing { from { width: 0 } to { width: 100% } }
+@keyframes blink { from, to { border-color: transparent } 50% { border-color: white } }
+
+/* Floating hearts */
+.heart {
+  position: absolute;
+  bottom: -10px;
+  color: #ff4081;
+  font-size: 20px;
+  animation: floatUp 6s linear infinite;
+  opacity: 0.7;
+}
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); opacity: 0.8; }
+  100% { transform: translateY(-120vh) scale(1.5); opacity: 0; }
+}
+
+/* Button */
+.scroll-btn {
+  margin-top: 40px;
+  background: #fff;
+  color: #e91e63;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.scroll-btn:hover {
+  background: #e91e63;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* STORY SECTION */
+.story {
+  min-height: 100vh;
+  background: #fff;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+.story h2 {
+  font-size: 2em;
+  color: #e91e63;
+  margin-bottom: 20px;
+}
+.story p {
+  max-width: 600px;
+  line-height: 1.6;
+  font-size: 1.1em;
+  margin-bottom: 25px;
+}
+
+/* FOOTER */
+.footer {
+  background: linear-gradient(120deg, #fad0c4, #ff9a9e);
+  padding: 40px;
+  text-align: center;
+  color: #fff;
+  font-size: 1.1em;
+}
+
+/* Popup */
+.popup {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.popup-box {
+  background: white;
+  padding: 25px 40px;
+  border-radius: 15px;
+  text-align: center;
+  color: #e91e63;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: fadeIn 0.5s ease;
+}
+.popup-box h3 {
+  margin-bottom: 15px;
+}
+.popup-box button {
+  background: #e91e63;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  margin: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.popup-box button:hover {
+  transform: scale(1.05);
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .hero h1 { font-size: 2em; }
+  .typing { font-size: 1em; }
+  .story h2 { font-size: 1.6em; }
+}
+</style>
+</head>
+
+<body>
+  <!-- Popup -->
+  <div class="popup" id="popup">
+    <div class="popup-box">
+      <h3>Can I play a song for you? 🎵</h3>
+      <button onclick="playSong()">Yes 💖</button>
+      <button onclick="closePopup()">Maybe Later 😅</button>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="glass-box">
+      <h1>Dont ever doubt me babe💫</h1>
+      <p class="typing">You’re the reason I smile these days❤️</p>
+      <button class="scroll-btn" onclick="scrollToStory()">Just Click It ↓</button>
+    </div>
+  </div>
+
+  <!-- Story -->
+  <section class="story" id="story">
+    <h2>I am all yours💕</h2>
+    <p>You are all i need babe, i need no one except <strong>you</strong> cause i dont even see anyone except you💞</p>
+    <p>II’m so obsessed with your smile. I know sometimes you worry that I might drift away or find someone else🥰</p>
+    <p>but please believe me when I say — there’s no one who could ever be you.❤️</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>I really love you pragati and i am all yours and will always be💕</p>
+  </footer>
+
+  <!-- Song -->
+  <audio id="bgMusic" loop>
+    <source src="Frank Ocean - Pink  White.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+  // Floating hearts
+  setInterval(() => {
+    const heart = document.createElement('div');
+    heart.classList.add('heart');
+    heart.innerHTML = '💖';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.animationDuration = (3 + Math.random() * 3) + 's';
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+  }, 500);
+
+  // Scroll to story
+  function scrollToStory() {
+    document.getElementById('story').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  // Music controls
+  function playSong() {
+    document.getElementById('popup').style.display = 'none';
+    const music = document.getElementById('bgMusic');
+    music.play().catch(err => console.log("Autoplay blocked:", err));
+  }
+
+  function closePopup() {
+    document.getElementById('popup').style.display = 'none';
+  }
+  </script>
+</body>
+</html>
